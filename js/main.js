@@ -49,8 +49,13 @@ function contactLinks() {
 function renderHero() {
   document.title = `${resume.name} — ${resume.title}`;
   $("#hero").append(
-    h("p", { class: "eyebrow" }, icon("pin"), resume.location),
-    h("h1", {}, resume.name),
+    h("div", { class: "hero-id" },
+      resume.photo && h("img", { class: "avatar", src: resume.photo, alt: `Photo of ${resume.name}`, width: 120, height: 120 }),
+      h("div", {},
+        h("p", { class: "eyebrow" }, icon("pin"), resume.location),
+        h("h1", {}, resume.name),
+      ),
+    ),
     h("p", { class: "role" }, resume.title),
     h("p", { class: "tagline" }, resume.tagline.join("  ·  ")),
     h("div", { class: "contact" },

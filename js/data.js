@@ -12,6 +12,8 @@ window.resume = {
     github: "https://github.com/danicastillodev",
   },
   pdf: "assets/Daniel_Castillo_Resume.pdf",
+  // Replace assets/photo.jpg (square, at least 240×240) to change the photo, or set to null to hide it.
+  photo: "assets/photo.jpg",
 
   highlights: [
     { value: "15+ years", label: "shipping production apps & APIs, incl. a product used by thousands of customers" },

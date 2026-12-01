@@ -115,6 +115,11 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Hero */
 .hero { padding-top: 72px; padding-bottom: 40px; }
+.hero-id { display: flex; align-items: center; gap: 28px; }
+.avatar {
+  width: 120px; height: 120px; flex: none; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--surface); box-shadow: 0 0 0 1px var(--line), var(--shadow);
+}
 .eyebrow {
   display: inline-flex; align-items: center; gap: 6px;
   margin: 0 0 16px; color: var(--muted); font-size: 14px;
@@ -250,6 +255,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 560px) {
   .wrap, .nav-inner { padding-inline: 16px; }
   .hero { padding-top: 40px; }
+  .hero-id { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .avatar { width: 96px; height: 96px; }
   .stats { grid-template-columns: 1fr; }
   .skills { grid-template-columns: 1fr; gap: 6px; }
   .skills dd { margin-bottom: 12px; }
