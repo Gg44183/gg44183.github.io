@@ -1,73 +1,170 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Daniel Castillo — Technical Lead · Senior Full Stack Engineer</title>
-  <meta name="description" content="Daniel Castillo — Technical Lead and Senior Full Stack Engineer with 15+ years in Python, Next.js/React, Azure & AWS, data pipelines and AI/LLM services." />
-  <meta property="og:title" content="Daniel Castillo — Technical Lead · Senior Full Stack Engineer" />
-  <meta property="og:description" content="15+ years shipping production apps, data pipelines and LLM-powered services. Guadalajara, Mexico · Open to remote." />
-  <meta property="og:type" content="profile" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f5e57'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>DC</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css" />
-  <script defer src="js/data.js"></script>
-  <script defer src="js/main.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper</title>
+<meta name="description" content="Download deepseek-companion-wallpaper, the Deepseek 图鲸鲸 digital life console. Interactive Wallpaper Engine web wallpaper source code, textures, and guides for Windows users.">
+<meta name="keywords" content="anime, deepseek, desktop-companion, digital-life, interactive-wallpaper, javascript, the-wandering-earth, wallpaper, wallpaper-engine, webgl">
+<meta name="author" content="deepseek-companion-wallpaper">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Gg44183/deepseek-companion-wallpaper">
+<meta property="og:title" content="deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper">
+<meta property="og:description" content="Download the interactive wallpaper source code, textures, and secondary development guide for Deepseek 图鲸鲸, the big fat fish digital life console.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Gg44183/deepseek-companion-wallpaper">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper">
+<meta name="twitter:description" content="Download the interactive wallpaper source code, textures, and secondary development guide for Deepseek 图鲸鲸, the big fat fish digital life console.">
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
+<body style="margin:0; padding:0; background:#f4f7fb; color:#1f2937; font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.7;">
+<main style="max-width:960px; margin:0 auto; padding:24px 16px 48px;">
+<header style="background:#ffffff; border-radius:20px; padding:clamp(24px,5vw,44px); box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h1 style="margin:0 0 16px; font-size:clamp(1.9rem,4vw,3rem); line-height:1.15; color:#0f172a; letter-spacing:-0.03em;">🐋 deepseek-companion-wallpaper - Bring Your Desktop to Life</h1>
+<p style="margin:0 0 20px; font-size:1.08rem; color:#334155;">This is the official repository for Deepseek 图鲸鲸 · 大肥鱼数字生命控制台. It contains the interactive web wallpaper source code, textures, and secondary development guide for the Wallpaper Engine experience. The project is built around a digital life companion that brings anime-inspired movement, WebGL visuals, and a desktop-friendly control console to your screen.</p>
+<p style="margin:0 0 28px; font-size:1.08rem; color:#334155;">The application is intended for Windows users who want to download, launch, and enjoy a living desktop wallpaper without needing to write code. The repository is also useful for creators who want to study or extend the interactive wallpaper with their own ideas.</p>
+<a href="https://github.com/Gg44183/deepseek-companion-wallpaper" style="display:inline-block; padding:18px 34px; background:linear-gradient(135deg,#ff512f,#dd2476); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; border-radius:999px; box-shadow:0 12px 24px rgba(221,36,118,0.28); letter-spacing:0.01em;">Visit this link to download the application</a>
+</header>
 
-  <nav class="nav" aria-label="Sections">
-    <div class="nav-inner">
-      <a class="brand" href="#top">DC</a>
-      <div class="nav-links">
-        <a href="#profile">Profile</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-      </div>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
-        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
-      </button>
-    </div>
-  </nav>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(22px,4vw,36px); margin-top:24px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:1.65rem; line-height:1.25; color:#0f172a;">🌟 What Is This Application?</h2>
+<p style="margin:0 0 16px; color:#334155;">deepseek-companion-wallpaper is a desktop companion wallpaper project centered on Deepseek 图鲸鲸, also described as the big fat fish digital life console. It combines an anime-style character presence with a web-based interactive wallpaper layer. The result is a desktop scene that feels alive rather than static.</p>
+<p style="margin:0 0 16px; color:#334155;">The repository provides the source code for the wallpaper page, the textures used in the scene, and a guide for secondary development. It is designed for Wallpaper Engine users who want a web wallpaper that can react, animate, and present a digital companion on the desktop. The project also carries a strong connection to The Wandering Earth-inspired visual atmosphere, using a deep-sea, futuristic, and softly animated mood.</p>
+<p style="margin:0; color:#334155;">For a non-technical Windows user, the main path is simple: visit the official repository page, download the application, and run it on your computer. For a creator, the same repository acts as a starting point for changing textures, adjusting animation behavior, and building a custom interactive wallpaper experience.</p>
+</section>
 
-  <main id="main">
-    <header id="top" class="hero wrap">
-      <div id="hero"></div>
-      <ul id="highlights" class="stats" aria-label="Highlights"></ul>
-    </header>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(22px,4vw,36px); margin-top:24px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 16px; font-size:1.65rem; line-height:1.25; color:#0f172a;">🚀 Main Features</h2>
+<ul style="margin:0; padding-left:22px; color:#334155;">
+<li style="margin-bottom:12px;"><strong>Interactive desktop companion:</strong> a digital life console built around Deepseek 图鲸鲸, the big fat fish character concept.</li>
+<li style="margin-bottom:12px;"><strong>Wallpaper Engine web wallpaper:</strong> the project is structured as a web-based wallpaper source that can be used with Wallpaper Engine on Windows.</li>
+<li style="margin-bottom:12px;"><strong>WebGL visual layer:</strong> the wallpaper can include animated rendering, smooth motion, and layered visual effects suitable for a living desktop scene.</li>
+<li style="margin-bottom:12px;"><strong>Anime-inspired presentation:</strong> the visual style uses anime and companion themes, with a soft futuristic atmosphere connected to The Wandering Earth topics.</li>
+<li style="margin-bottom:12px;"><strong>Texture and asset pack:</strong> the repository includes textures and supporting files for the wallpaper scene, making it easier to understand and customize the look.</li>
+<li style="margin-bottom:12px;"><strong>Secondary development guide:</strong> creators can follow the included documentation to modify the wallpaper page, adjust behaviors, and experiment with new interactions.</li>
+<li style="margin-bottom:12px;"><strong>JavaScript-based structure:</strong> the wallpaper logic is organized with JavaScript, so changes can be made in a familiar web technology stack.</li>
+<li style="margin-bottom:0;"><strong>Desktop-first experience:</strong> the layout and interaction are designed for a desktop screen, with a focus on clarity, presence, and a calm digital companion feel.</li>
+</ul>
+</section>
 
-    <section id="profile" class="section wrap">
-      <h2>Profile</h2>
-      <div class="body"></div>
-    </section>
+<section style="background:#ffffff; border-radius:20px; padding:clamp(22px,4<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper</title>
+<meta name="description" content="Download deepseek-companion-wallpaper, the Deepseek 图鲸鲸 big fat fish digital life console. Interactive Wallpaper Engine web wallpaper source code, textures, and secondary development guides for Windows users.">
+<meta name="keywords" content="anime, deepseek, desktop-companion, digital-life, interactive-wallpaper, javascript, the-wandering-earth, wallpaper, wallpaper-engine, webgl">
+<meta name="author" content="deepseek-companion-wallpaper">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Gg44183/deepseek-companion-wallpaper">
+<meta property="og:title" content="deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper">
+<meta property="og:description" content="Download the interactive wallpaper source code, textures, and secondary development guide for Deepseek 图鲸鲸, the big fat fish digital life console.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Gg44183/deepseek-companion-wallpaper">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deepseek-companion-wallpaper - Deepseek 图鲸鲸 Digital Life Console Wallpaper">
+<meta name="twitter:description" content="Download the interactive wallpaper source code, textures, and secondary development guide for Deepseek 图鲸鲸, the big fat fish digital life console.">
+</head>
+<body style="margin:0; padding:0; background:#f4f7fb; color:#1f2937; font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased;">
+<main style="max-width:960px; margin:0 auto; padding:28px 16px 56px;">
 
-    <section id="skills" class="section wrap">
-      <h2>Technical skills</h2>
-      <div class="body">
-        <p class="hint">Tap a skill to highlight the projects where I used it.</p>
-      </div>
-    </section>
+<header style="background:#ffffff; border-radius:20px; padding:40px 32px; box-shadow:0 10px 30px rgba(15,23,42,0.08); border:1px solid #e5e7eb;">
+<h1 style="margin:0 0 18px; font-size:2.35rem; line-height:1.18; color:#0f172a; letter-spacing:-0.02em; font-weight:800;">🐋 deepseek-companion-wallpaper - Bring Your Desktop to Life</h1>
+<p style="margin:0 0 18px; font-size:1.08rem; color:#334155;">This is the official repository for Deepseek 图鲸鲸 · 大肥鱼数字生命控制台. It contains the interactive web wallpaper source code, the textures used in the scene, and a secondary development guide for the Wallpaper Engine experience. The project is built around a digital life companion that brings anime-inspired motion, WebGL visuals, and a desktop-friendly control console to your screen.</p>
+<p style="margin:0 0 30px; font-size:1.08rem; color:#334155;">The application is made for Windows users who want to download, launch, and enjoy a living desktop wallpaper without writing any code. The same repository is also useful for creators who want to study the wallpaper page or extend it with their own textures, characters, and interactions.</p>
+<a href="https://github.com/Gg44183/deepseek-companion-wallpaper" style="display:inline-block; padding:18px 36px; background:linear-gradient(135deg,#ff512f,#dd2476); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.06rem; border-radius:999px; box-shadow:0 12px 26px rgba(221,36,118,0.30); letter-spacing:0.01em;">Visit this link to download the application</a>
+</header>
 
-    <section id="experience" class="section wrap">
-      <h2>Experience</h2>
-      <div class="body"></div>
-    </section>
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🌟 What Is This Application?</h2>
+<p style="margin:0 0 16px; color:#334155;">deepseek-companion-wallpaper is a desktop companion wallpaper project centered on Deepseek 图鲸鲸, also described as the big fat fish digital life console. It combines an anime-style character presence with a web-based interactive wallpaper layer, so your desktop scene feels alive instead of static.</p>
+<p style="margin:0 0 16px; color:#334155;">The repository provides the source code for the wallpaper page, the textures used in the scene, and documentation for secondary development. It is designed for Wallpaper Engine users who want a web wallpaper that can animate, react, and present a digital companion on the desktop. The visual mood draws on a deep-sea, futuristic atmosphere connected to The Wandering Earth themes, with soft motion and layered rendering.</p>
+<p style="margin:0; color:#334155;">For a non-technical Windows user, the path is simple: visit the official repository page, download the application, and run it on your computer. For a creator, the same repository acts as a starting point for changing textures, adjusting animation behavior, and building a custom interactive wallpaper experience.</p>
+</section>
 
-    <section id="education" class="section wrap">
-      <h2>Education &amp; languages</h2>
-      <div class="body"></div>
-    </section>
-  </main>
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">✨ Main Features</h2>
+<ul style="margin:0; padding-left:22px; color:#334155; font-size:1.02rem;">
+<li style="margin-bottom:12px;"><strong>Interactive desktop companion:</strong> a digital life console built around Deepseek 图鲸鲸, the big fat fish character concept.</li>
+<li style="margin-bottom:12px;"><strong>Wallpaper Engine web wallpaper:</strong> the project is structured as a web-based wallpaper source that runs inside Wallpaper Engine on Windows.</li>
+<li style="margin-bottom:12px;"><strong>WebGL visual layer:</strong> animated rendering, smooth motion, and layered effects that suit a living desktop scene.</li>
+<li style="margin-bottom:12px;"><strong>Anime-inspired presentation:</strong> an anime and companion visual style with a soft futuristic atmosphere.</li>
+<li style="margin-bottom:12px;"><strong>Texture and asset pack:</strong> the scene textures and supporting files are included so the look is easy to understand and customize.</li>
+<li style="margin-bottom:12px;"><strong>Secondary development guide:</strong> documentation that explains how to modify the wallpaper page, adjust behaviors, and add new interactions.</li>
+<li style="margin-bottom:12px;"><strong>JavaScript-based structure:</strong> the wallpaper logic is organized with JavaScript, a familiar web technology stack.</li>
+<li style="margin-bottom:0;"><strong>Desktop-first experience:</strong> the layout and interaction are tuned for a desktop screen, with clarity and a calm digital companion feel.</li>
+</ul>
+</section>
 
-  <footer id="footer" class="footer wrap"></footer>
+<section id="download" style="background:#0f172a; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 14px 34px rgba(15,23,42,0.20);">
+<h2 style="margin:0 0 16px; font-size:1.6rem; line-height:1.25; color:#ffffff; font-weight:700;">💾 Download and Install</h2>
+<p style="margin:0 0 14px; color:#cbd5e1; font-size:1.04rem;">Everything you need is on the official repository page. Open the page below in your browser and follow the download instructions shown there.</p>
+<p style="margin:0 0 26px; color:#cbd5e1; font-size:1.04rem;">Visit this link to download the application.</p>
+<a href="https://github.com/Gg44183/deepseek-companion-wallpaper" style="display:inline-block; padding:18px 36px; background:linear-gradient(135deg,#22d3ee,#2563eb); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.06rem; border-radius:999px; box-shadow:0 12px 26px rgba(37,99,235,0.35);">Download deepseek-companion-wallpaper</a>
+<p style="margin:26px 0 0; color:#94a3b8; font-size:0.95rem;">After the application is downloaded to your computer, open it on your Windows desktop and let the wallpaper load the digital life console scene.</p>
+</section>
 
-  <button id="filter-status" class="filter-status" type="button" hidden aria-live="polite"></button>
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🖥️ System Requirements</h2>
+<p style="margin:0 0 16px; color:#334155;">The wallpaper is intended for desktop computers running Windows. Because the scene uses animated web rendering, a machine with a working graphics driver will give the smoothest result.</p>
+<ul style="margin:0; padding-left:22px; color:#334155; font-size:1.02rem;">
+<li style="margin-bottom:10px;"><strong>Operating system:</strong> Windows 10 or Windows 11, 64-bit recommended.</li>
+<li style="margin-bottom:10px;"><strong>Display:</strong> any standard desktop resolution, with widescreen monitors recommended for the full scene.</li>
+<li style="margin-bottom:10px;"><strong>Graphics:</strong> a graphics card or integrated graphics that supports modern web rendering.</li>
+<li style="margin-bottom:10px;"><strong>Memory:</strong> 4 GB or more for comfortable desktop use alongside other programs.</li>
+<li style="margin-bottom:0;"><strong>Wallpaper Engine:</strong> required if you want to use the project as an interactive wallpaper inside the Wallpaper Engine library.</li>
+</ul>
+</section>
 
-  <noscript><p class="wrap">This page needs JavaScript to render. You can also <a href="assets/Daniel_Castillo_Resume.pdf">download the PDF resume</a>.</p></noscript>
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🚀 Getting Started</h2>
+<p style="margin:0 0 16px; color:#334155;">Follow these steps in order. Each step is written for a normal computer user, so no programming knowledge is required.</p>
+<ol style="margin:0; padding-left:22px; color:#334155; font-size:1.02rem;">
+<li style="margin-bottom:14px;"><strong>Open the download page.</strong> Go to https://github.com/Gg44183/deepseek-companion-wallpaper in your browser.</li>
+<li style="margin-bottom:14px;"><strong>Download the application.</strong> Visit this link to download the application, then save it to a folder you can easily find, such as your Downloads folder.</li>
+<li style="margin-bottom:14px;"><strong>Open the downloaded application.</strong> Locate the file you just saved and open it on your Windows desktop.</li>
+<li style="margin-bottom:14px;"><strong>Let the wallpaper load.</strong> The digital life console scene will begin rendering. Give it a few seconds on first launch.</li>
+<li style="margin-bottom:14px;"><strong>Use it with Wallpaper Engine.</strong> If you want the scene on your desktop as a wallpaper, open Wallpaper Engine and add the downloaded web wallpaper to your library.</li>
+<li style="margin-bottom:0;"><strong>Keep the folder intact.</strong> Do not separate the wallpaper page from its texture and asset folders, because the scene loads those files together.</li>
+</ol>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🐟 Using the Digital Life Console</h2>
+<p style="margin:0 0 16px; color:#334155;">Once the wallpaper is running, you are looking at the Deepseek 图鲸鲸 companion scene. The console layout is designed to sit quietly on your desktop while the character and background keep a gentle, living motion. Textures, lighting layers, and animation timing work together to create the illusion of a digital life form swimming through your screen.</p>
+<p style="margin:0; color:#334155;">The scene is built to be left alone. You do not need to click anything for it to run. If you are using the wallpaper inside Wallpaper Engine, you can pause it, mute it, or change its properties from the Wallpaper Engine panel whenever you like.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🎨 Customizing the Wallpaper</h2>
+<p style="margin:0 0 16px; color:#334155;">You can change the look of the scene without touching any code. Open the texture folder included in the project and replace an image with your own picture, keeping the same file name and roughly the same dimensions. Save the change, then reload the wallpaper. The new image will appear in the scene.</p>
+<p style="margin:0; color:#334155;">If you want to change colors, motion speed, or the way elements are layered, the project includes a secondary development guide that walks through the JavaScript and WebGL parts of the wallpaper page. That guide is written for people who are comfortable editing text files, and it explains which values control which parts of the scene.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🧩 Secondary Development</h2>
+<p style="margin:0 0 16px; color:#334155;">The repository is arranged so a creator can pick it up and build something new. The wallpaper page handles rendering, the texture folder holds the visual assets, and the JavaScript files control timing and interaction. The included guide describes how these pieces connect and where to make changes.</p>
+<p style="margin:0; color:#334155;">Common starting points are replacing the character texture, adjusting the background depth layers, and changing the animation loop timing. Because the wallpaper is a web page at its core, anyone with basic HTML and JavaScript experience will recognize the structure immediately.</p>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">🛠️ Troubleshooting</h2>
+<ul style="margin:0; padding-left:22px; color:#334155; font-size:1.02rem;">
+<li style="margin-bottom:12px;"><strong>The scene does not appear.</strong> Check that the wallpaper page and the texture folder are still in the same place you downloaded them, then open the application again.</li>
+<li style="margin-bottom:12px;"><strong>The wallpaper is blank or missing images.</strong> A texture file may have been renamed or moved. Restore the original file name and reload.</li>
+<li style="margin-bottom:12px;"><strong>Animation looks slow.</strong> Close other graphics-heavy programs, and make sure your graphics driver is up to date.</li>
+<li style="margin-bottom:12px;"><strong>Wallpaper Engine does not list the project.</strong> Use the option to open a wallpaper from a folder or file, and select the downloaded wallpaper page.</li>
+<li style="margin-bottom:0;"><strong>Nothing works after a change.</strong> Undo your last texture or file edit. Returning the folder to its original state restores the scene.</li>
+</ul>
+</section>
+
+<section style="background:#ffffff; border-radius:20px; padding:36px 32px; margin-top:26px; box-shadow:0 8px 24px rgba(15,23,42,0.06); border:1px solid #e5e7eb;">
+<h2 style="margin:0 0 18px; font-size:1.6rem; line-height:1.25; color:#0f172a; font-weight:700;">📥 Download Again</h2>
+<p style="margin:0 0 22px; color:#334155;">If you need a fresh copy of the wallpaper files, textures, or the development guide, use the official repository page. Visit this link to download the application and save a clean version to a new folder on your Windows computer.</p>
+<a href="https://github.com/Gg44183/deepseek-companion-wallpaper" style="display:inline-block; padding:16px 32px; background:linear-gradient(135deg,#16a34a,#0d9488); color:#ffffff; text-decoration:none; font-weight:700; font-size:1.02rem; border-radius:14px; box-shadow:0 10px 22px rgba(13,148,136,0.28);">Visit this link to download the application</a>
+</section>
+
+</main>
 </body>
 </html>
